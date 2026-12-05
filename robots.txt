@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+Sitemap: https://18183sf.github.io/sitemap.xml
